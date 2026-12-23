@@ -11,8 +11,8 @@ import {
 
 describe('isSiteTheme', () => {
   it('accepts known ids only', () => {
-    expect(isSiteTheme('baglio')).toBe(true);
-    expect(isSiteTheme('oggi')).toBe(true);
+    expect(isSiteTheme('style#1')).toBe(true);
+    expect(isSiteTheme('style#2')).toBe(true);
     expect(isSiteTheme('sera')).toBe(false);
     expect(isSiteTheme(null)).toBe(false);
   });
@@ -22,9 +22,9 @@ describe('applySiteTheme', () => {
   it('sets data-theme and persists', () => {
     const root = { setAttribute: vi.fn() } as unknown as HTMLElement;
     const setItem = vi.fn();
-    expect(applySiteTheme('oggi', { root, storage: { setItem } })).toBe('oggi');
-    expect(root.setAttribute).toHaveBeenCalledWith('data-theme', 'oggi');
-    expect(setItem).toHaveBeenCalledWith(SITE_THEME_STORAGE_KEY, 'oggi');
+    expect(applySiteTheme('style#2', { root, storage: { setItem } })).toBe('style#2');
+    expect(root.setAttribute).toHaveBeenCalledWith('data-theme', 'style#2');
+    expect(setItem).toHaveBeenCalledWith(SITE_THEME_STORAGE_KEY, 'style#2');
   });
 });
 
@@ -32,8 +32,8 @@ describe('toggleSiteTheme', () => {
   it('flips between SITE_THEMES and wraps', () => {
     const root = { setAttribute: vi.fn() } as unknown as HTMLElement;
     const storage = { setItem: vi.fn() };
-    expect(toggleSiteTheme('baglio', { root, storage })).toBe('oggi');
-    expect(toggleSiteTheme('oggi', { root, storage })).toBe('baglio');
+    expect(toggleSiteTheme('style#1', { root, storage })).toBe('style#2');
+    expect(toggleSiteTheme('style#2', { root, storage })).toBe('style#1');
     expect(toggleSiteTheme('nope', { root, storage })).toBe(SITE_THEMES[0]);
   });
 });
@@ -41,15 +41,15 @@ describe('toggleSiteTheme', () => {
 describe('initSiteTheme', () => {
   it('prefers storage over the current attribute', () => {
     const root = {
-      getAttribute: () => 'baglio',
+      getAttribute: () => 'style#1',
       setAttribute: vi.fn()
     } as unknown as HTMLElement;
     const storage = {
-      getItem: () => 'oggi',
+      getItem: () => 'style#2',
       setItem: vi.fn()
     };
-    expect(initSiteTheme({ root, storage })).toBe('oggi');
-    expect(root.setAttribute).toHaveBeenCalledWith('data-theme', 'oggi');
+    expect(initSiteTheme({ root, storage })).toBe('style#2');
+    expect(root.setAttribute).toHaveBeenCalledWith('data-theme', 'style#2');
   });
 
   it('falls back to attribute then default', () => {

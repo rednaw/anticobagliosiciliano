@@ -21,11 +21,11 @@
 }
 
 /* —— Theme values (swappable) ——
-   Shipping default: baglio. Add alternate palettes as [data-theme="…"] blocks;
+   Shipping default: style#1. Add alternate palettes as [data-theme="…"] blocks;
    override only the roles you need. Structure below must keep using var(--*). */
 
 :root,
-[data-theme='baglio'] {
+[data-theme='style#1'] {
   --ink: #161814;
   --ink-soft: #3a3f38;
   --muted: #6b7168;
@@ -53,7 +53,7 @@
   single sans for display+body, cooler flat paper, charcoal action, one sharp accent.
   Use to feel how much of “old brochure” is palette/type vs photography and layout.
 */
-[data-theme='oggi'] {
+[data-theme='style#2'] {
   --ink: #121212;
   --ink-soft: #3f3f46;
   --muted: #71717a;

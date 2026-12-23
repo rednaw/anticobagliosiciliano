@@ -1,9 +1,9 @@
 /** Site theme ids — values live in `src/app.css` `[data-theme]` blocks. */
-export const SITE_THEMES = ['baglio', 'oggi'] as const;
+export const SITE_THEMES = ['style#1', 'style#2'] as const;
 
 export type SiteTheme = (typeof SITE_THEMES)[number];
 
-export const DEFAULT_SITE_THEME: SiteTheme = 'baglio';
+export const DEFAULT_SITE_THEME: SiteTheme = 'style#1';
 
 export const SITE_THEME_STORAGE_KEY = 'abs-theme';
 
