@@ -1,4 +1,5 @@
 import { asset } from '$app/paths';
+import type { AssetPath } from '$app/types';
 import { get, writable } from 'svelte/store';
 import { getNetworkInformation, isSlowNetwork } from './network-quality';
 import { proveFullMedia } from './network-prove';
@@ -12,7 +13,8 @@ const PROBE_SOURCE = 'images/arrive/mappa.jpg';
 
 function probeUrl(): string {
   if (import.meta.env.PROD) {
-    return asset('images/arrive/mappa-light.webp');
+    // Emitted into static/ by scripts/optimize-site-images.mjs during `npm run build`.
+    return asset(PROBE_SOURCE.replace(/\.jpg$/i, '-light.webp') as AssetPath);
   }
   return asset(PROBE_SOURCE);
 }
