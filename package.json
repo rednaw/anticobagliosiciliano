@@ -28,7 +28,7 @@
     "@sveltejs/adapter-static": "^3.0.11",
     "@sveltejs/kit": "^2.70.4",
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
-    "@sveltia/cms": "0.273.1",
+    "@sveltia/cms": "5.22.0",
     "@types/leaflet": "^1.9.23",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
