@@ -4,7 +4,7 @@ vi.mock('$app/paths', () => ({
   asset: (path: string) => path
 }));
 
-import { baglioLocation, homeCopy, housesSource, inbox } from '$lib/data/content';
+import { baglioLocation, homeCopy, housesSource, inbox } from '#lib/data/content.ts';
 import {
   LODGING_ID_FRAGMENT,
   RENTAL_ID_FRAGMENT,

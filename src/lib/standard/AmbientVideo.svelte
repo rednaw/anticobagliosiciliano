@@ -1,6 +1,7 @@
 <script lang="ts">
   import { asset } from '$app/paths';
-  import { responsiveImage } from '$lib/public-image';
+  import type { AssetPath } from '$app/types';
+  import { responsiveImage } from '#lib/public-image.ts';
   import { page } from '$app/state';
   import {
     AUTOPLAY_PREPARE_MS,
@@ -11,11 +12,11 @@
     homeCinemaSession,
     parkVideoAtEnd,
     showAmbientControl
-  } from '$lib/standard/ambient-video';
-  import { mediaTier, markLight } from '$lib/standard/network-tier';
-  import { REDUCE_MOTION_QUERY, subscribeMediaQuery } from '$lib/standard/media-query';
-  import { site } from '$lib/data/content';
-  import { pick } from '$lib/standard/i18n';
+  } from '#lib/standard/ambient-video.ts';
+  import { mediaTier, markLight } from '#lib/standard/network-tier.ts';
+  import { REDUCE_MOTION_QUERY, subscribeMediaQuery } from '#lib/standard/media-query.ts';
+  import { site } from '#lib/data/content.ts';
+  import { pick } from '#lib/standard/i18n.ts';
 
   let {
     src,
@@ -281,7 +282,7 @@
     onended={finishPlayback}
   >
     {#if sourceAttached}
-      <source src={asset(src)} type="video/mp4" />
+      <source src={asset(src.replace(/^\/+/, '') as AssetPath)} type="video/mp4" />
     {/if}
     {pick(site.videoUnsupported, locale)}
   </video>

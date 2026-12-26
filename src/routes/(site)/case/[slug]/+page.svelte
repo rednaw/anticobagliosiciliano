@@ -1,12 +1,12 @@
 <script lang="ts">
-  import { responsiveImage } from '$lib/public-image';
+  import { responsiveImage } from '#lib/public-image.ts';
   import { page } from '$app/state';
-  import GalleryCarousel from '$lib/standard/GalleryCarousel.svelte';
-  import Reveal from '$lib/standard/Reveal.svelte';
-  import SectionHead from '$lib/standard/SectionHead.svelte';
-  import { accommodationCopy, contactCopy, houses } from '$lib/data/content';
-  import { contactHref, localize, pick, siteHref, splitParagraphs } from '$lib/standard/i18n';
-  import { mediaTier } from '$lib/standard/network-tier';
+  import GalleryCarousel from '#lib/standard/GalleryCarousel.svelte';
+  import Reveal from '#lib/standard/Reveal.svelte';
+  import SectionHead from '#lib/standard/SectionHead.svelte';
+  import { accommodationCopy, contactCopy, houses } from '#lib/data/content.ts';
+  import { contactHref, localize, pick, siteHref, splitParagraphs } from '#lib/standard/i18n.ts';
+  import { mediaTier } from '#lib/standard/network-tier.ts';
 
   let { data } = $props();
   const locale = $derived(page.data.locale);

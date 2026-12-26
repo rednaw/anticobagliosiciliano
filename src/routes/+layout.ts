@@ -1,4 +1,4 @@
-import { localeFromPath } from '$lib/locale';
+import { localeFromPath } from '#lib/locale.ts';
 import type { LayoutLoad } from './$types';
 
 export const prerender = true;

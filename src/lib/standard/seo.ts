@@ -8,11 +8,11 @@ import {
   imperdibiliTitle,
   privacyCopy,
   site
-} from '$lib/data/content';
-import { stripBase, type Locale } from '$lib/locale';
-import { publicImage } from '$lib/public-image';
-import { SITE_ORIGIN } from '$lib/site-config';
-import { absoluteUrl, pick } from '$lib/standard/i18n';
+} from '#lib/data/content.ts';
+import { stripBase, type Locale } from '#lib/locale.ts';
+import { publicImage } from '#lib/public-image.ts';
+import { SITE_ORIGIN } from '#lib/site-config.ts';
+import { absoluteUrl, pick } from '#lib/standard/i18n.ts';
 
 /** Default share card — same wide still as the homepage hero. */
 export const OG_IMAGE_PATH = homeCopy.portone.wide;

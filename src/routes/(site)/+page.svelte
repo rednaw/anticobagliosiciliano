@@ -1,9 +1,9 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { responsiveImage } from '$lib/public-image';
-  import AmbientVideo from '$lib/standard/AmbientVideo.svelte';
-  import Reveal from '$lib/standard/Reveal.svelte';
-  import SectionHead from '$lib/standard/SectionHead.svelte';
+  import { responsiveImage } from '#lib/public-image.ts';
+  import AmbientVideo from '#lib/standard/AmbientVideo.svelte';
+  import Reveal from '#lib/standard/Reveal.svelte';
+  import SectionHead from '#lib/standard/SectionHead.svelte';
   import {
     amenities,
     awards,
@@ -12,10 +12,10 @@
     houses,
     imperdibiliTitle,
     places
-  } from '$lib/data/content';
-  import { localize, pick, siteHref, splitParagraphs } from '$lib/standard/i18n';
-  import { PORTRAIT_ASPECT_QUERY, REDUCE_MOTION_QUERY, subscribeMediaQuery } from '$lib/standard/media-query';
-  import { mediaTier } from '$lib/standard/network-tier';
+  } from '#lib/data/content.ts';
+  import { localize, pick, siteHref, splitParagraphs } from '#lib/standard/i18n.ts';
+  import { PORTRAIT_ASPECT_QUERY, REDUCE_MOTION_QUERY, subscribeMediaQuery } from '#lib/standard/media-query.ts';
+  import { mediaTier } from '#lib/standard/network-tier.ts';
 
   /** Portone hero, then aerial video; desktop adds a scroll-driven Chi siamo card. */
   const locale = $derived(page.data.locale);

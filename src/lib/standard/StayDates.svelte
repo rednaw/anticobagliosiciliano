@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { contactCopy } from '$lib/data/content';
-  import { calendarDateInZone } from '$lib/data/lodgify';
-  import { dismissable } from '$lib/standard/dismiss';
-  import FieldTrigger from '$lib/standard/FieldTrigger.svelte';
+  import { contactCopy } from '#lib/data/content.ts';
+  import { calendarDateInZone } from '#lib/data/lodgify.ts';
+  import { dismissable } from '#lib/standard/dismiss.ts';
+  import FieldTrigger from '#lib/standard/FieldTrigger.svelte';
   import {
     applyDaySelection,
     cursorAfterKey,
@@ -13,8 +13,8 @@
     cursorForMonth,
     parseIso,
     weekdayLabels
-  } from '$lib/standard/stay-dates';
-  import { pick, type Locale } from '$lib/standard/i18n';
+  } from '#lib/standard/stay-dates.ts';
+  import { pick, type Locale } from '#lib/standard/i18n.ts';
 
   let {
     checkIn = $bindable(''),

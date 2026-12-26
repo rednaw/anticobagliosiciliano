@@ -1,11 +1,11 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { arriveCopy, baglioLocation } from '$lib/data/content';
-  import ArriveMap from '$lib/standard/ArriveMap.svelte';
-  import WeatherChip from '$lib/standard/WeatherChip.svelte';
-  import { googleMapsLinkWithLocale } from '$lib/standard/place-directions';
-  import { pick } from '$lib/standard/i18n';
-  import { PORTRAIT_ASPECT_QUERY, subscribeMediaQuery } from '$lib/standard/media-query';
+  import { arriveCopy, baglioLocation } from '#lib/data/content.ts';
+  import ArriveMap from '#lib/standard/ArriveMap.svelte';
+  import WeatherChip from '#lib/standard/WeatherChip.svelte';
+  import { googleMapsLinkWithLocale } from '#lib/standard/place-directions.ts';
+  import { pick } from '#lib/standard/i18n.ts';
+  import { PORTRAIT_ASPECT_QUERY, subscribeMediaQuery } from '#lib/standard/media-query.ts';
 
   const locale = $derived(page.data.locale);
   const heading = $derived(pick(arriveCopy.title, locale));

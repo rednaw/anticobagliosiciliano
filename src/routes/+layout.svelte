@@ -1,7 +1,7 @@
 <script lang="ts">
-  import favicon from '$lib/assets/favicon.svg?no-inline';
-  import { homeCopy } from '$lib/data/content';
-  import { SITE_PUBLIC } from '$lib/site-config';
+  import favicon from '#lib/assets/favicon.svg?no-inline';
+  import { homeCopy } from '#lib/data/content.ts';
+  import { SITE_PUBLIC } from '#lib/site-config.ts';
 
   let { children } = $props();
 </script>

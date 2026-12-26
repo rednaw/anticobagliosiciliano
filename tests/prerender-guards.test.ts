@@ -15,7 +15,7 @@ describe('prerender regressions', () => {
 
   it('does not read page.url.search while prerendering (that threw on every HTML page)', () => {
     const header = read('src/lib/standard/Header.svelte');
-    expect(header).toMatch(/import\s*\{\s*building\s*\}\s*from\s*'\$app\/environment'/);
+    expect(header).toMatch(/import\s*\{\s*building\s*\}\s*from\s*'\$app\/env'/);
     expect(header).toMatch(/building\s*\?\s*''\s*:\s*page\.url\.search/);
   });
 

@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { arriveCopy, inbox, privacyCopy, homeCopy } from '$lib/data/content';
-  import { pick, siteHref } from '$lib/standard/i18n';
+  import { arriveCopy, inbox, privacyCopy, homeCopy } from '#lib/data/content.ts';
+  import { pick, siteHref } from '#lib/standard/i18n.ts';
 
   const locale = $derived(page.data.locale);
   const privacy = $derived(siteHref(locale, 'privacy'));

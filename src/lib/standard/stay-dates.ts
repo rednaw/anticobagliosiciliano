@@ -1,4 +1,4 @@
-import { addDays } from '$lib/data/lodgify';
+import { addDays } from '#lib/data/lodgify.ts';
 
 export { addDays };
 

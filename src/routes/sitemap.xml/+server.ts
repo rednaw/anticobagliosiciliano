@@ -1,6 +1,6 @@
-import { housesSource } from '$lib/data/content';
-import { SITE_ORIGIN } from '$lib/site-config';
-import { absoluteUrl, standardHref, type Locale } from '$lib/standard/i18n';
+import { housesSource } from '#lib/data/content.ts';
+import { SITE_ORIGIN } from '#lib/site-config.ts';
+import { absoluteUrl, standardHref, type Locale } from '#lib/standard/i18n.ts';
 import type { RequestHandler } from './$types';
 
 export const prerender = true;

@@ -1,8 +1,8 @@
 <script lang="ts">
   import { tick } from 'svelte';
-  import { dismissable } from '$lib/standard/dismiss';
-  import FieldTrigger from '$lib/standard/FieldTrigger.svelte';
-  import { optionIndexAfterKey } from '$lib/standard/picker';
+  import { dismissable } from '#lib/standard/dismiss.ts';
+  import FieldTrigger from '#lib/standard/FieldTrigger.svelte';
+  import { optionIndexAfterKey } from '#lib/standard/picker.ts';
 
   type Option = { value: string; label: string; disabled?: boolean };
 

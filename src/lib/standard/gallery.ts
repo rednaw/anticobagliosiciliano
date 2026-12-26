@@ -1,4 +1,4 @@
-import type { Locale } from '$lib/locale';
+import type { Locale } from '#lib/locale.ts';
 
 /** Wrap a carousel index. Empty galleries have no valid index. */
 export function wrapIndex(next: number, count: number): number | null {

@@ -1,12 +1,12 @@
 import { describe, expect, it, vi } from 'vitest';
 
 vi.mock('$app/paths', () => ({
-  asset: (path: string) => `/anticobagliosiciliano${path}`
+  asset: (path: string) => `/anticobagliosiciliano/${path.replace(/^\/+/, '')}`
 }));
 
-vi.mock('$lib/standard/network-tier', async () => {
-  const actual = await vi.importActual<typeof import('$lib/standard/network-tier')>(
-    '$lib/standard/network-tier'
+vi.mock('#lib/standard/network-tier.ts', async () => {
+  const actual = await vi.importActual<typeof import('#lib/standard/network-tier.ts')>(
+    '#lib/standard/network-tier.ts'
   );
   return {
     ...actual,

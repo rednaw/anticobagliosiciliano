@@ -1,5 +1,5 @@
-import { SITE_BASE } from '$lib/site-config';
-import { absoluteUrl } from '$lib/standard/i18n';
+import { SITE_BASE } from '#lib/site-config.ts';
+import { absoluteUrl } from '#lib/standard/i18n.ts';
 import type { RequestHandler } from './$types';
 
 export const prerender = true;

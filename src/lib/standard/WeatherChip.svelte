@@ -1,15 +1,15 @@
 <script lang="ts">
   import { asset } from '$app/paths';
   import { page } from '$app/state';
-  import { weatherCopy } from '$lib/data/content';
-  import { pick } from '$lib/standard/i18n';
-  import { mediaTier } from '$lib/standard/network-tier';
+  import { weatherCopy } from '#lib/data/content.ts';
+  import { pick } from '#lib/standard/i18n.ts';
+  import { mediaTier } from '#lib/standard/network-tier.ts';
   import {
     fetchBaglioWeather,
     weatherIconStem,
     type WeatherBucket,
     type WeatherReading
-  } from '$lib/standard/weather';
+  } from '#lib/standard/weather.ts';
   import type { Snippet } from 'svelte';
 
   let {
@@ -64,7 +64,7 @@
   );
   const iconSrc = $derived(
     reading
-      ? asset(`/weather/${weatherIconStem(reading.bucket, reading.isDay)}.svg`)
+      ? asset(`weather/${weatherIconStem(reading.bucket, reading.isDay)}.svg`)
       : ''
   );
 </script>

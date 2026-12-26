@@ -1,4 +1,4 @@
-import { baglioLocation } from '$lib/data/content';
+import { baglioLocation } from '#lib/data/content.ts';
 
 export const OPEN_METEO_ORIGIN = 'https://api.open-meteo.com';
 export const WEATHER_FETCH_MS = 3_500;
@@ -26,8 +26,17 @@ export function weatherBucketFromCode(code: number): WeatherBucket | null {
   return null;
 }
 
+export type WeatherIconStem =
+  | 'clear-day'
+  | 'clear-night'
+  | 'cloudy'
+  | 'fog'
+  | 'rain'
+  | 'snow'
+  | 'thunderstorms';
+
 /** Meteocons monochrome stem under `/weather/{stem}.svg` (vendored MIT). */
-export function weatherIconStem(bucket: WeatherBucket, isDay = true): string {
+export function weatherIconStem(bucket: WeatherBucket, isDay = true): WeatherIconStem {
   if (bucket === 'clear') return isDay ? 'clear-day' : 'clear-night';
   if (bucket === 'storm') return 'thunderstorms';
   return bucket;

@@ -1,5 +1,5 @@
-import { contactCopy, housesSource, inbox } from '$lib/data/content';
-import { pick, type Locale } from '$lib/standard/i18n';
+import { contactCopy, housesSource, inbox } from '#lib/data/content.ts';
+import { pick, type Locale } from '#lib/standard/i18n.ts';
 
 export const MESSAGE_MAX_LENGTH = 500;
 

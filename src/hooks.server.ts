@@ -1,6 +1,7 @@
-import { localeFromPath } from '$lib/locale';
-import { SITE_BASE } from '$lib/site-config';
-import type { Handle } from '@sveltejs/kit';
+import { dev } from '$app/env';
+import { localeFromPath } from '#lib/locale.ts';
+import { SITE_BASE } from '#lib/site-config.ts';
+import type { Handle } from '@sveltejs/kit/hooks';
 
 const CSP_META = /<meta\s+http-equiv="content-security-policy"[^>]*>\s*/i;
 const UMAMI_SCRIPT =
@@ -19,6 +20,10 @@ export const handle: Handle = async ({ event, resolve }) => {
   const response = await resolve(event, {
     transformPageChunk: ({ html }) => {
       let out = html.replace(/<html\b([^>]*)\blang="it"/, `<html$1lang="${locale}"`);
+      if (dev) {
+        // Strip analytics in dev — production builds keep it in app.html.
+        out = out.replace(UMAMI_SCRIPT, '');
+      }
       if (admin) {
         // ssr=false shells omit layout <svelte:head>; inject what static admin had.
         // Drop public analytics — CMS must not pollute Umami.

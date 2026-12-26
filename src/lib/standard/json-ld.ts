@@ -1,8 +1,8 @@
-import { accommodationCopy, baglioLocation, getHouse, homeCopy, housesSource, inbox } from '$lib/data/content';
-import type { Locale } from '$lib/locale';
-import { publicImage } from '$lib/public-image';
-import { SITE_ORIGIN } from '$lib/site-config';
-import { absoluteUrl, pick, standardHref } from '$lib/standard/i18n';
+import { accommodationCopy, baglioLocation, getHouse, homeCopy, housesSource, inbox } from '#lib/data/content.ts';
+import type { Locale } from '#lib/locale.ts';
+import { publicImage } from '#lib/public-image.ts';
+import { SITE_ORIGIN } from '#lib/site-config.ts';
+import { absoluteUrl, pick, standardHref } from '#lib/standard/i18n.ts';
 import { OG_IMAGE_PATH, routeKey } from './seo';
 
 export const LODGING_ID_FRAGMENT = '#lodging';

@@ -4,8 +4,8 @@ vi.mock('$app/paths', () => ({
   asset: (path: string) => path
 }));
 
-import { arriveCopy, contactCopy, homeCopy, housesSource, privacyCopy } from '$lib/data/content';
-import { pick } from '$lib/locale';
+import { arriveCopy, contactCopy, homeCopy, housesSource, privacyCopy } from '#lib/data/content.ts';
+import { pick } from '#lib/locale.ts';
 import { pageSeo } from './seo';
 
 describe('pageSeo', () => {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { baglioLocation } from '$lib/data/content';
+import { baglioLocation } from '#lib/data/content.ts';
 import { ARRIVE_MAP, arriveMinZoomForView } from './arrive-map';
 
 function inBounds(lat: number, lon: number) {

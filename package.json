@@ -3,6 +3,9 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
+  "imports": {
+    "#lib/*": "./src/lib/*"
+  },
   "scripts": {
     "dev": "vite dev",
     "build": "node scripts/optimize-site-images.mjs && vite build && node scripts/optimize-site-images.mjs prune",
@@ -25,8 +28,8 @@
   "devDependencies": {
     "@fontsource-variable/figtree": "^6.0.0",
     "@fontsource-variable/fraunces": "^6.0.0",
-    "@sveltejs/adapter-static": "^3.0.11",
-    "@sveltejs/kit": "^2.70.4",
+    "@sveltejs/adapter-static": "^4.0.2",
+    "@sveltejs/kit": "^3.7.0",
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@sveltia/cms": "5.22.0",
     "@types/leaflet": "^1.9.23",

@@ -1,4 +1,4 @@
-import { houseEntries, loadHouse } from '$lib/standard/house-page';
+import { houseEntries, loadHouse } from '#lib/standard/house-page.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
 export const entries: EntryGenerator = houseEntries;

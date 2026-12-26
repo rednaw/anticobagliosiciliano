@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { imperdibiliPhotoCreditsCopy } from '$lib/data/content';
-  import type { Locale } from '$lib/locale';
-  import { pick } from '$lib/standard/i18n';
+  import { imperdibiliPhotoCreditsCopy } from '#lib/data/content.ts';
+  import type { Locale } from '#lib/locale.ts';
+  import { pick } from '#lib/standard/i18n.ts';
 
   type Credit = {
     author: string;

@@ -1,11 +1,11 @@
 <script lang="ts">
-  import { responsiveImage } from '$lib/public-image';
+  import { responsiveImage } from '#lib/public-image.ts';
   import { page } from '$app/state';
-  import { baglioLocation, imperdibiliLead, imperdibiliPhotoCreditsCopy, imperdibiliRouteCopy, imperdibiliTitle, places } from '$lib/data/content';
-  import { placeDirectionApps } from '$lib/standard/place-directions';
-  import Reveal from '$lib/standard/Reveal.svelte';
-  import { pick, siteHref } from '$lib/standard/i18n';
-  import { mediaTier } from '$lib/standard/network-tier';
+  import { baglioLocation, imperdibiliLead, imperdibiliPhotoCreditsCopy, imperdibiliRouteCopy, imperdibiliTitle, places } from '#lib/data/content.ts';
+  import { placeDirectionApps } from '#lib/standard/place-directions.ts';
+  import Reveal from '#lib/standard/Reveal.svelte';
+  import { pick, siteHref } from '#lib/standard/i18n.ts';
+  import { mediaTier } from '#lib/standard/network-tier.ts';
 
   const locale = $derived(page.data.locale);
   const tier = $derived($mediaTier);

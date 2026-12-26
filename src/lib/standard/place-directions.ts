@@ -1,4 +1,4 @@
-import type { Locale } from '$lib/locale';
+import type { Locale } from '#lib/locale.ts';
 
 export type LatLon = { lat: number; lon: number };
 

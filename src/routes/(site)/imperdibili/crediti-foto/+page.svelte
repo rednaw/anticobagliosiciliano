@@ -1,8 +1,8 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { imperdibiliPhotoCreditsCopy, imperdibiliTitle, places } from '$lib/data/content';
-  import PlaceImageCredit from '$lib/standard/PlaceImageCredit.svelte';
-  import { pick, siteHref } from '$lib/standard/i18n';
+  import { imperdibiliPhotoCreditsCopy, imperdibiliTitle, places } from '#lib/data/content.ts';
+  import PlaceImageCredit from '#lib/standard/PlaceImageCredit.svelte';
+  import { pick, siteHref } from '#lib/standard/i18n.ts';
 
   const locale = $derived(page.data.locale);
   const creditedPlaces = $derived(places(locale).filter((place) => place.imageCredit));

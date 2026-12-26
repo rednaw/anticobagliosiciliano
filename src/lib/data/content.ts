@@ -1,5 +1,5 @@
-import type { Locale, LocalizedString } from '$lib/locale';
-import { localize } from '$lib/locale';
+import type { Locale, LocalizedString } from '#lib/locale.ts';
+import { localize } from '#lib/locale.ts';
 import amenitiesYaml from '../../content/pages/amenities.yml';
 import arriveYaml from '../../content/pages/arrive.yml';
 import awardsYaml from '../../content/pages/awards.yml';

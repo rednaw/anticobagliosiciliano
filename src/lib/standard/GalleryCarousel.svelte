@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { responsiveImage } from '$lib/public-image';
+  import { responsiveImage } from '#lib/public-image.ts';
   import { page } from '$app/state';
-  import { indexAfterKey, photoAlt as galleryPhotoAlt, wrapIndex } from '$lib/standard/gallery';
-  import { accommodationCopy } from '$lib/data/content';
-  import { pick } from '$lib/standard/i18n';
-  import { mediaTier } from '$lib/standard/network-tier';
+  import { indexAfterKey, photoAlt as galleryPhotoAlt, wrapIndex } from '#lib/standard/gallery.ts';
+  import { accommodationCopy } from '#lib/data/content.ts';
+  import { pick } from '#lib/standard/i18n.ts';
+  import { mediaTier } from '#lib/standard/network-tier.ts';
 
   let {
     images,

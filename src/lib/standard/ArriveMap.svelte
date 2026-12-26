@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { responsiveImage } from '$lib/public-image';
-  import { baglioLocation, homeCopy } from '$lib/data/content';
+  import { responsiveImage } from '#lib/public-image.ts';
+  import { baglioLocation, homeCopy } from '#lib/data/content.ts';
   import type { Map as LeafletMap } from 'leaflet';
   import { ARRIVE_MAP, arriveMinZoomForView } from './arrive-map';
-  import { mediaTier } from '$lib/standard/network-tier';
+  import { mediaTier } from '#lib/standard/network-tier.ts';
 
   let {
     alt,

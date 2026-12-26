@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
-import { accommodationCopy, getHouse, housesSource } from '$lib/data/content';
-import { pick, type Locale } from '$lib/standard/i18n';
+import { accommodationCopy, getHouse, housesSource } from '#lib/data/content.ts';
+import { pick, type Locale } from '#lib/standard/i18n.ts';
 
 export const houseEntries = () => housesSource.map((h) => ({ slug: h.slug }));
 

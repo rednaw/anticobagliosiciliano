@@ -1,4 +1,4 @@
-import type { Locale } from '$lib/locale';
+import type { Locale } from '#lib/locale.ts';
 
 // See https://svelte.dev/docs/kit/types#app.d.ts
 // for information about these interfaces

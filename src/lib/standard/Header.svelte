@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { building } from '$app/environment';
-  import { site, arriveCopy, accommodationCopy, contactCopy, homeCopy, imperdibiliTitle } from '$lib/data/content';
+  import { building } from '$app/env';
+  import { site, arriveCopy, accommodationCopy, contactCopy, homeCopy, imperdibiliTitle } from '#lib/data/content.ts';
   import {
     contactHref,
     counterpartHref,
@@ -13,7 +13,7 @@
     stripBase,
     withBase,
     type Locale
-  } from '$lib/standard/i18n';
+  } from '#lib/standard/i18n.ts';
   import {
     DEFAULT_SITE_THEME,
     SITE_THEMES,
@@ -21,7 +21,7 @@
     initSiteTheme,
     isSiteTheme,
     type SiteTheme
-  } from '$lib/standard/theme';
+  } from '#lib/standard/theme.ts';
 
   let open = $state(false);
   let menuBtn: HTMLButtonElement | undefined = $state();

@@ -8,11 +8,11 @@ export type MediaTier = 'full' | 'light';
 const STORAGE_KEY = 'media-tier';
 
 /** Committed JPEG; prod probe uses the light WebP sibling (small, always emitted). */
-const PROBE_SOURCE = '/images/arrive/mappa.jpg';
+const PROBE_SOURCE = 'images/arrive/mappa.jpg';
 
 function probeUrl(): string {
   if (import.meta.env.PROD) {
-    return asset(PROBE_SOURCE.replace(/\.jpg$/i, '-light.webp'));
+    return asset('images/arrive/mappa-light.webp');
   }
   return asset(PROBE_SOURCE);
 }

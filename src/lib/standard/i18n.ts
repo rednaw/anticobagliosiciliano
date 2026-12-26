@@ -1,8 +1,8 @@
-import { stripBase, type Locale } from '$lib/locale';
-import { SITE_BASE, SITE_ORIGIN } from '$lib/site-config';
+import { stripBase, type Locale } from '#lib/locale.ts';
+import { SITE_BASE, SITE_ORIGIN } from '#lib/site-config.ts';
 
-export type { Locale } from '$lib/locale';
-export { pick, localize, splitParagraphs } from '$lib/locale';
+export type { Locale } from '#lib/locale.ts';
+export { pick, localize, splitParagraphs } from '#lib/locale.ts';
 export { stripBase };
 
 /** App path (no base). `subpath` e.g. `imperdibili`, `case/casa-1`, or ``. */

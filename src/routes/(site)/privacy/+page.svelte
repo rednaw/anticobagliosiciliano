@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { inbox, privacyCopy } from '$lib/data/content';
-  import { pick } from '$lib/standard/i18n';
+  import { inbox, privacyCopy } from '#lib/data/content.ts';
+  import { pick } from '#lib/standard/i18n.ts';
 
   const locale = $derived(page.data.locale);
   const heading = $derived(pick(privacyCopy.title, locale));

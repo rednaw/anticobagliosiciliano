@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
   import { onMount } from 'svelte';
-  import { contactCopy, housesSource, inbox } from '$lib/data/content';
+  import { contactCopy, housesSource, inbox } from '#lib/data/content.ts';
   import {
     MESSAGE_MAX_LENGTH,
     acceptedHouseSlug,
@@ -10,16 +10,16 @@
     gateMailtoClick,
     housesFreeHint,
     messageValidity
-  } from '$lib/standard/contact-mail';
+  } from '#lib/standard/contact-mail.ts';
   import {
     freeHouses,
     nightIsOccupied,
     occupancySnapshot,
     stayIsOccupied
-  } from '$lib/standard/occupancy';
-  import Picker from '$lib/standard/Picker.svelte';
-  import StayDates from '$lib/standard/StayDates.svelte';
-  import { CONTACT_HOUSE_PARAM, pick } from '$lib/standard/i18n';
+  } from '#lib/standard/occupancy.ts';
+  import Picker from '#lib/standard/Picker.svelte';
+  import StayDates from '#lib/standard/StayDates.svelte';
+  import { CONTACT_HOUSE_PARAM, pick } from '#lib/standard/i18n.ts';
 
   const ADULT_OPTIONS = numberOptions(1, 20);
   const CHILD_OPTIONS = numberOptions(0, 20);

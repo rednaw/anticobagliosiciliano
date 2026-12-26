@@ -1,6 +1,11 @@
 import { asset } from '$app/paths';
-import type { MediaTier } from '$lib/standard/network-tier';
-import { getMediaTier } from '$lib/standard/network-tier';
+import type { AssetPath } from '$app/types';
+import type { MediaTier } from '#lib/standard/network-tier.ts';
+import { getMediaTier } from '#lib/standard/network-tier.ts';
+
+function toAssetPath(path: string): AssetPath {
+  return path.replace(/^\/+/, '') as AssetPath;
+}
 
 /**
  * In production the build emits WebP into `static/` before prerender, then
@@ -21,7 +26,7 @@ export function publicImage(
 
 /** Production full-tier WebP (or committed original in dev). Prefer `responsiveImage` in page markup. */
 export function imageAsset(path: string): string {
-  return asset(publicImage(path));
+  return asset(toAssetPath(publicImage(path)));
 }
 
 /**
@@ -31,5 +36,5 @@ export function imageAsset(path: string): string {
  */
 export function responsiveImage(path: string, opts?: { tier?: MediaTier }): string {
   const tier = opts?.tier ?? getMediaTier();
-  return asset(publicImage(path, import.meta.env.PROD, tier));
+  return asset(toAssetPath(publicImage(path, import.meta.env.PROD, tier)));
 }

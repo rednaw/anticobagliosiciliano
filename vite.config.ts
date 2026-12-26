@@ -5,9 +5,6 @@ import { defineConfig, type Plugin } from 'vite';
 import { parse as parseYaml } from 'yaml';
 import { SITE_BASE } from './src/lib/site-config.ts';
 
-const UMAMI_SCRIPT =
-  /<script[\s\S]*?analytics\.rednaw\.nl\/script\.js[\s\S]*?<\/script>\s*/;
-
 /** Self-hosted Umami (`script.js` + `/api/send`). */
 const UMAMI_ORIGIN = 'https://analytics.rednaw.nl';
 
@@ -36,24 +33,9 @@ function yamlDataPlugin(): Plugin {
   };
 }
 
-/** Strip analytics tags in dev — production builds keep them in app.html. */
-function analyticsDevPlugin(): Plugin {
-  return {
-    name: 'analytics-dev',
-    transformIndexHtml: {
-      order: 'pre',
-      handler(html, ctx) {
-        if (!ctx.server) return html;
-        return html.replace(UMAMI_SCRIPT, '');
-      }
-    }
-  };
-}
-
 export default defineConfig({
   plugins: [
     yamlDataPlugin(),
-    analyticsDevPlugin(),
     sveltekit({
       compilerOptions: {
         // Force runes mode for the project, except for libraries. Can be removed in svelte 6.

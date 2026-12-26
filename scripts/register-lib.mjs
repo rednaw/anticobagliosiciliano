@@ -16,9 +16,10 @@ function existingFile(base) {
 
 registerHooks({
   resolve(specifier, context, nextResolve) {
-    if (specifier.startsWith('$lib')) {
+    if (specifier.startsWith('#lib') || specifier.startsWith('$lib')) {
+      const prefix = specifier.slice(0, 4);
       const rest =
-        specifier === '$lib' || specifier === '$lib/' ? '' : specifier.slice('$lib/'.length);
+        specifier === prefix || specifier === `${prefix}/` ? '' : specifier.slice(prefix.length + 1);
       const resolved = existingFile(path.join(libRoot, rest));
       if (resolved) {
         return { url: resolved, shortCircuit: true, importAttributes: context.importAttributes };

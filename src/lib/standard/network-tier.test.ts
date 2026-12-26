@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 vi.mock('$app/paths', () => ({
-  asset: (path: string) => `/base${path}`
+  asset: (path: string) => `/base/${path.replace(/^\/+/, '')}`
 }));
 
 const proveFullMedia = vi.fn<typeof import('./network-prove').proveFullMedia>();

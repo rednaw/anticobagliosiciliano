@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import CMS from '@sveltia/cms';
-  import { cmsConfig } from '$lib/cms-config';
+  import { cmsConfig } from '#lib/cms-config.ts';
 
   onMount(() => {
     void CMS.init({

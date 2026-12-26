@@ -3,19 +3,19 @@
   import { page } from '$app/state';
   import figtree from '@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2?url';
   import fraunces from '@fontsource-variable/fraunces/files/fraunces-latin-standard-normal.woff2?url';
-  import Header from '$lib/standard/Header.svelte';
-  import Footer from '$lib/standard/Footer.svelte';
-  import { SITE_ORIGIN } from '$lib/site-config';
-  import { site } from '$lib/data/content';
+  import Header from '#lib/standard/Header.svelte';
+  import Footer from '#lib/standard/Footer.svelte';
+  import { SITE_ORIGIN } from '#lib/site-config.ts';
+  import { site } from '#lib/data/content.ts';
   import {
     absoluteUrl,
     counterpartHref,
     pick
-  } from '$lib/standard/i18n';
-  import { publicImage } from '$lib/public-image';
-  import { OG_IMAGE_HEIGHT, OG_IMAGE_PATH, OG_IMAGE_WIDTH, pageSeo } from '$lib/standard/seo';
-  import { jsonLdScriptContent, pageJsonLd } from '$lib/standard/json-ld';
-  import { initMediaTier } from '$lib/standard/network-tier';
+  } from '#lib/standard/i18n.ts';
+  import { publicImage } from '#lib/public-image.ts';
+  import { OG_IMAGE_HEIGHT, OG_IMAGE_PATH, OG_IMAGE_WIDTH, pageSeo } from '#lib/standard/seo.ts';
+  import { jsonLdScriptContent, pageJsonLd } from '#lib/standard/json-ld.ts';
+  import { initMediaTier } from '#lib/standard/network-tier.ts';
 
   let { children } = $props();
 

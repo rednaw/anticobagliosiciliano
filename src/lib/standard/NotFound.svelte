@@ -1,8 +1,8 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { homeCopy, site } from '$lib/data/content';
-  import { localeFromPath } from '$lib/locale';
-  import { pick, siteHref } from '$lib/standard/i18n';
+  import { homeCopy, site } from '#lib/data/content.ts';
+  import { localeFromPath } from '#lib/locale.ts';
+  import { pick, siteHref } from '#lib/standard/i18n.ts';
 
   let { status, head = true }: { status?: number; head?: boolean } = $props();
 
