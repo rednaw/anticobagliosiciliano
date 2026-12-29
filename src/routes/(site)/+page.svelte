@@ -424,6 +424,7 @@
 
   .cinema-stage {
     position: relative;
+    margin-top: clamp(0.75rem, 1.8vh, 1.15rem);
     background: var(--sea-deep);
   }
 
